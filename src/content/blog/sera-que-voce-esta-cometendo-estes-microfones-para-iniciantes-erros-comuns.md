@@ -2,7 +2,7 @@
 title: "Será que você está cometendo estes Microfones para Iniciantes erros comuns?"
 description: "Será que você está cometendo estes Microfones para Iniciantes erros comuns?"
 pubDate: "2026-12-26"
-heroImage: "/images/sera-que-voce-esta-cometendo-estes-microfones-para-iniciantes-erros-comuns.jpg"
+heroImage: "https://images.pexels.com/photos/33108728/pexels-photo-33108728.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones"
   - "Gravação de Áudio"

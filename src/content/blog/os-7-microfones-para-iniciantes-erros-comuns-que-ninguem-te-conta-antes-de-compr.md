@@ -2,7 +2,7 @@
 title: "Os 7 Microfones para Iniciantes erros comuns que ninguém te conta antes de comprar"
 description: "Os 7 Microfones para Iniciantes erros comuns que ninguém te conta antes de comprar"
 pubDate: "2026-12-26"
-heroImage: "/images/os-7-microfones-para-iniciantes-erros-comuns-que-ninguem-te-conta-antes-de-compr.jpg"
+heroImage: "https://images.pexels.com/photos/4442517/pexels-photo-4442517.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones"
   - "gravação de áudio"

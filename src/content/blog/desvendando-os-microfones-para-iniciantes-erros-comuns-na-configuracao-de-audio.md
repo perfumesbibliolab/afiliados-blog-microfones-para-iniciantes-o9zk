@@ -2,7 +2,7 @@
 title: "Desvendando os Microfones para Iniciantes erros comuns na configuração de áudio"
 description: "Desvendando os Microfones para Iniciantes erros comuns na configuração de áudio"
 pubDate: "2026-12-26"
-heroImage: "/images/desvendando-os-microfones-para-iniciantes-erros-comuns-na-configuracao-de-audio.jpg"
+heroImage: "https://images.pexels.com/photos/6860630/pexels-photo-6860630.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones"
   - "Configuração Audio"

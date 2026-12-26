@@ -2,7 +2,7 @@
 title: "Microfones para Iniciantes erros comuns na hora de escolher seu modelo ideal"
 description: "Microfones para Iniciantes erros comuns na hora de escolher seu modelo ideal"
 pubDate: "2026-12-26"
-heroImage: "/images/microfones-para-iniciantes-erros-comuns-na-hora-de-escolher-seu-modelo-ideal.jpg"
+heroImage: "https://images.pexels.com/photos/9044287/pexels-photo-9044287.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfone iniciante"
   - "escolha correta microfone"

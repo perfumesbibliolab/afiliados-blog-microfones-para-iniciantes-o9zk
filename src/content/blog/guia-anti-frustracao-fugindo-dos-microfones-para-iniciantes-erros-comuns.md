@@ -2,7 +2,7 @@
 title: "Guia anti-frustração: fugindo dos Microfones para Iniciantes erros comuns"
 description: "Descubra os principais erros ao escolher microfones para iniciantes e evite frustrações desnecessárias. Esse guia completo traz dicas práticas para você tomar a melhor decisão."
 pubDate: "2026-12-26"
-heroImage: "/images/guia-anti-frustracao-fugindo-dos-microfones-para-iniciantes-erros-comuns.jpg"
+heroImage: "https://images.pexels.com/photos/7192241/pexels-photo-7192241.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones"
   - "Gravação áudio"

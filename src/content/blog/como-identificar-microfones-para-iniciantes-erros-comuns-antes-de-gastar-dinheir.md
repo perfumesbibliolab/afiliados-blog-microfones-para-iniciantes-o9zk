@@ -2,7 +2,7 @@
 title: "Como identificar Microfones para Iniciantes erros comuns antes de gastar dinheiro"
 description: "Como identificar Microfones para Iniciantes erros comuns antes de gastar dinheiro"
 pubDate: "2026-12-26"
-heroImage: "/images/como-identificar-microfones-para-iniciantes-erros-comuns-antes-de-gastar-dinheir.jpg"
+heroImage: "https://images.pexels.com/photos/8348466/pexels-photo-8348466.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "como"
   - "identificar"

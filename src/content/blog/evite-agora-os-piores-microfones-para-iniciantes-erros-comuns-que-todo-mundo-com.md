@@ -2,7 +2,7 @@
 title: "Evite agora os piores Microfones para Iniciantes erros comuns que todo mundo comete"
 description: "Evite agora os piores Microfones para Iniciantes erros comuns que todo mundo comete"
 pubDate: "2026-12-26"
-heroImage: "/images/evite-agora-os-piores-microfones-para-iniciantes-erros-comuns-que-todo-mundo-com.jpg"
+heroImage: "https://images.pexels.com/photos/7192241/pexels-photo-7192241.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfones para iniciantes"
   - "dicas de áudio"

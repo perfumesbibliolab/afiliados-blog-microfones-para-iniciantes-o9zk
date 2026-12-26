@@ -2,7 +2,7 @@
 title: "Qual o impacto real dos Microfones para Iniciantes erros comuns na sua voz?"
 description: "Qual o impacto real dos Microfones para Iniciantes erros comuns na sua voz?"
 pubDate: "2026-12-26"
-heroImage: "/images/qual-o-impacto-real-dos-microfones-para-iniciantes-erros-comuns-na-sua-voz.jpg"
+heroImage: "https://images.pexels.com/photos/7086729/pexels-photo-7086729.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones para iniciantes"
   - "Erros comuns ao gravar audio"

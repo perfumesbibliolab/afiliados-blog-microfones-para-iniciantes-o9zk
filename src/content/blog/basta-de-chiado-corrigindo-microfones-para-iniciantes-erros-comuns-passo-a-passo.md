@@ -2,7 +2,7 @@
 title: "Basta de chiado! Corrigindo Microfones para Iniciantes erros comuns passo a passo"
 description: "Basta de chiado! Corrigindo Microfones para Iniciantes erros comuns passo a passo"
 pubDate: "2026-12-26"
-heroImage: "/images/basta-de-chiado-corrigindo-microfones-para-iniciantes-erros-comuns-passo-a-passo.jpg"
+heroImage: "https://images.pexels.com/photos/1840320/pexels-photo-1840320.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfone Chiado"
   - "Resolução Problemas Audiovisuais"

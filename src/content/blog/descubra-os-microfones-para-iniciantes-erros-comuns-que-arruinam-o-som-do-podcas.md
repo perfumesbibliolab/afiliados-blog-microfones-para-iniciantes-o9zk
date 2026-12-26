@@ -2,7 +2,7 @@
 title: "Descubra os Microfones para Iniciantes erros comuns que arruínam o som do podcast"
 description: "Evite os erros mais comuns na escolha do microfone para iniciantes e garanta um som de qualidade em seus podcasts."
 pubDate: "2026-12-26"
-heroImage: "/images/descubra-os-microfones-para-iniciantes-erros-comuns-que-arruinam-o-som-do-podcas.jpg"
+heroImage: "https://images.pexels.com/photos/11884525/pexels-photo-11884525.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfone podcast"
   - "equipamentos podcasting"

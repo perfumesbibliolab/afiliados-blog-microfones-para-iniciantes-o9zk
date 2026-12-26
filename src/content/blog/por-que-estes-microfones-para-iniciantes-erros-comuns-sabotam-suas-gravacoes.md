@@ -2,7 +2,7 @@
 title: "Por que estes Microfones para Iniciantes erros comuns sabotam suas gravações"
 description: "Por que estes Microfones para Iniciantes erros comuns sabotam suas gravações"
 pubDate: "2026-12-26"
-heroImage: "/images/por-que-estes-microfones-para-iniciantes-erros-comuns-sabotam-suas-gravacoes.jpg"
+heroImage: "https://images.pexels.com/photos/10933702/pexels-photo-10933702.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfone para iniciantes"
   - "Erros comuns microfones"

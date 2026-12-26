@@ -2,7 +2,7 @@
 title: "Tudo o que você precisa saber para não sofrer com Microfones para Iniciantes erros comuns"
 description: "Escolher o microfone perfeito para iniciantes é essencial para um bom começo na gravação de áudio. Descubra os erros comuns a evitar e faça uma escolha informada."
 pubDate: "2026-12-26"
-heroImage: "/images/tudo-o-que-voce-precisa-saber-para-nao-sofrer-com-microfones-para-iniciantes-err.jpg"
+heroImage: "https://images.pexels.com/photos/164928/pexels-photo-164928.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfone"
   - "Gravação de Áudio"

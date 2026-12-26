@@ -2,7 +2,7 @@
 title: "Fique atento a estes Microfones para Iniciantes erros comuns na primeira compra"
 description: "Fique atento a estes Microfones para Iniciantes erros comuns na primeira compra"
 pubDate: "2026-12-26"
-heroImage: "/images/fique-atento-a-estes-microfones-para-iniciantes-erros-comuns-na-primeira-compra.jpg"
+heroImage: "https://images.pexels.com/photos/33108728/pexels-photo-33108728.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "fique"
   - "atento"

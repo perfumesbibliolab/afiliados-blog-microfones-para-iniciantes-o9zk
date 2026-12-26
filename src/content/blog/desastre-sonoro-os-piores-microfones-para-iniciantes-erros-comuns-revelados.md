@@ -2,7 +2,7 @@
 title: "Desastre sonoro: os piores Microfones para Iniciantes erros comuns revelados"
 description: "Desastre sonoro: os piores Microfones para Iniciantes erros comuns revelados"
 pubDate: "2026-12-26"
-heroImage: "/images/desastre-sonoro-os-piores-microfones-para-iniciantes-erros-comuns-revelados.jpg"
+heroImage: "https://images.pexels.com/photos/8198616/pexels-photo-8198616.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "desastre"
   - "sonoro"

@@ -2,7 +2,7 @@
 title: "Pare já de repetir estes Microfones para Iniciantes erros comuns ao gravar"
 description: "Pare já de repetir estes Microfones para Iniciantes erros comuns ao gravar"
 pubDate: "2026-12-26"
-heroImage: "/images/pare-ja-de-repetir-estes-microfones-para-iniciantes-erros-comuns-ao-gravar.jpg"
+heroImage: "https://images.pexels.com/photos/6860630/pexels-photo-6860630.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfone iniciante"
   - "comparativo de microfones"

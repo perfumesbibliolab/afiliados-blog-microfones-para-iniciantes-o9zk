@@ -2,7 +2,7 @@
 title: "Errar menos: como contornar Microfones para Iniciantes erros comuns no home studio"
 description: "Errar menos: como contornar Microfones para Iniciantes erros comuns no home studio"
 pubDate: "2026-12-26"
-heroImage: "/images/errar-menos-como-contornar-microfones-para-iniciantes-erros-comuns-no-home-studi.jpg"
+heroImage: "https://images.pexels.com/photos/8198616/pexels-photo-8198616.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones para iniciantes"
   - "Home Studio"
