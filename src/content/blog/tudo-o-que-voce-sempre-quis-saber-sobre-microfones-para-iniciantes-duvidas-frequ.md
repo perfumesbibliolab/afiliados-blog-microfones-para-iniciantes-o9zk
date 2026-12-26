@@ -2,7 +2,7 @@
 title: "Tudo o que você sempre quis saber sobre Microfones para Iniciantes dúvidas frequentes"
 description: "Tudo o que você sempre quis saber sobre Microfones para Iniciantes dúvidas frequentes"
 pubDate: "2026-12-26"
-heroImage: "/images/tudo-o-que-voce-sempre-quis-saber-sobre-microfones-para-iniciantes-duvidas-frequ.jpg"
+heroImage: "https://images.pexels.com/photos/210777/pexels-photo-210777.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tudo"
   - "voce"

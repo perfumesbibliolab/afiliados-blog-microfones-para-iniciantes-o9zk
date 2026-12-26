@@ -2,7 +2,7 @@
 title: "Microfones para Iniciantes dúvidas frequentes: O que ninguém te conta antes de comprar"
 description: "Microfones para Iniciantes dúvidas frequentes: O que ninguém te conta antes de comprar"
 pubDate: "2026-12-26"
-heroImage: "/images/microfones-para-iniciantes-duvidas-frequentes-o-que-ninguem-te-conta-antes-de-co.jpg"
+heroImage: "https://images.pexels.com/photos/9044287/pexels-photo-9044287.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones para Iniciantes"
   - "Dúvidas Frequentes sobre microfone"

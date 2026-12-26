@@ -2,7 +2,7 @@
 title: "Qual o segredo por trás das Microfones para Iniciantes dúvidas frequentes mais comuns?"
 description: "Qual o segredo por trás das Microfones para Iniciantes dúvidas frequentes mais comuns?"
 pubDate: "2026-12-26"
-heroImage: "/images/qual-o-segredo-por-tras-das-microfones-para-iniciantes-duvidas-frequentes-mais-c.jpg"
+heroImage: "https://images.pexels.com/photos/8198616/pexels-photo-8198616.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfones iniciais"
   - "podcasting"

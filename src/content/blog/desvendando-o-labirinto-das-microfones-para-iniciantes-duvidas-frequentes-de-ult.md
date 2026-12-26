@@ -2,7 +2,7 @@
 title: "Desvendando o labirinto das Microfones para Iniciantes dúvidas frequentes de última hora"
 description: "Desvendando o labirinto das Microfones para Iniciantes dúvidas frequentes de última hora"
 pubDate: "2026-12-26"
-heroImage: "/images/desvendando-o-labirinto-das-microfones-para-iniciantes-duvidas-frequentes-de-ult.jpg"
+heroImage: "https://images.pexels.com/photos/10464788/pexels-photo-10464788.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfone Dinâmico"
   - "Microfone Condensador"

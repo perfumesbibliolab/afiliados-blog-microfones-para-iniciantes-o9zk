@@ -2,7 +2,7 @@
 title: "Comparativo definitivo: O impacto das Microfones para Iniciantes dúvidas frequentes na sua escolha"
 description: "Comparativo definitivo: O impacto das Microfones para Iniciantes dúvidas frequentes na sua escolha"
 pubDate: "2026-12-26"
-heroImage: "/images/comparativo-definitivo-o-impacto-das-microfones-para-iniciantes-duvidas-frequent.jpg"
+heroImage: "https://images.pexels.com/photos/39934694/pexels-photo-39934694.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones para iniciantes"
   - "escolha do primeiro microfone"

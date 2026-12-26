@@ -2,7 +2,7 @@
 title: "Passo a passo para esclarecer Microfones para Iniciantes dúvidas frequentes com facilidade"
 description: "Passo a passo para esclarecer Microfones para Iniciantes dúvidas frequentes com facilidade"
 pubDate: "2026-12-26"
-heroImage: "/images/passo-a-passo-para-esclarecer-microfones-para-iniciantes-duvidas-frequentes-com-.jpg"
+heroImage: "https://images.pexels.com/photos/33108728/pexels-photo-33108728.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones"
   - "Gravação de Áudio"

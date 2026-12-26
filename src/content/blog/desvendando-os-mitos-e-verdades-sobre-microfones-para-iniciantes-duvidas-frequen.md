@@ -2,7 +2,7 @@
 title: "Desvendando os mitos e verdades sobre Microfones para Iniciantes dúvidas frequentes"
 description: "Saiba tudo sobre microfones para iniciantes e desvende mitos com nossas dicas essenciais. Descubra o melhor modelo para você!"
 pubDate: "2026-12-26"
-heroImage: "/images/desvendando-os-mitos-e-verdades-sobre-microfones-para-iniciantes-duvidas-frequen.jpg"
+heroImage: "https://images.pexels.com/photos/31050644/pexels-photo-31050644.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfone para iniciantes"
   - "comparativo microfones"

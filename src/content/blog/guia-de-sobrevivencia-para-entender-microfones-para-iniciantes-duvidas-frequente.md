@@ -2,7 +2,7 @@
 title: "Guia de sobrevivência para entender Microfones para Iniciantes dúvidas frequentes sem enrolação"
 description: "Guia de sobrevivência para entender Microfones para Iniciantes dúvidas frequentes sem enrolação"
 pubDate: "2026-12-26"
-heroImage: "/images/guia-de-sobrevivencia-para-entender-microfones-para-iniciantes-duvidas-frequente.jpg"
+heroImage: "https://images.pexels.com/photos/36025679/pexels-photo-36025679.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones"
   - "Gravação de Áudio"

@@ -2,7 +2,7 @@
 title: "Descubra agora como tirar proveito das Microfones para Iniciantes dúvidas frequentes"
 description: "Descubra agora como tirar proveito das Microfones para Iniciantes dúvidas frequentes"
 pubDate: "2026-12-26"
-heroImage: "/images/descubra-agora-como-tirar-proveito-das-microfones-para-iniciantes-duvidas-freque.jpg"
+heroImage: "https://images.pexels.com/photos/12813603/pexels-photo-12813603.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones"
   - "gravação de áudio"

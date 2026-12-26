@@ -2,7 +2,7 @@
 title: "Será que vale a pena ignorar as Microfones para Iniciantes dúvidas frequentes?"
 description: "Será que vale a pena ignorar as Microfones para Iniciantes dúvidas frequentes?"
 pubDate: "2026-12-26"
-heroImage: "/images/sera-que-vale-a-pena-ignorar-as-microfones-para-iniciantes-duvidas-frequentes.jpg"
+heroImage: "https://images.pexels.com/photos/7086729/pexels-photo-7086729.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones"
   - "Iniciantes"
