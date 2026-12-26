@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Microfones para Iniciantes vale a pena: O Que Ninguém Te Conta Antes da Compra"
 description: "Descubra o guia definitivo sobre microfones para iniciantes. Saiba tudo antes de comprar e saiba quais são os erros comuns a evitar."
 pubDate: "2026-12-26"
-heroImage: "/images/guia-definitivo-de-microfones-para-iniciantes-vale-a-pena-o-que-ninguem-te-conta.jpg"
+heroImage: "https://images.pexels.com/photos/39934694/pexels-photo-39934694.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones para iniciantes"
   - "dicas sobre microfones"

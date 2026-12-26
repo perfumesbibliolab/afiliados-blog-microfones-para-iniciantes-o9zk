@@ -2,7 +2,7 @@
 title: "Cuidado Antes de Comprar Microfones para Iniciantes vale a pena: 5 Erros Que Quase Todo Mundo Comete"
 description: "Cuidado Antes de Comprar Microfones para Iniciantes vale a pena: 5 Erros Que Quase Todo Mundo Comete"
 pubDate: "2026-12-26"
-heroImage: "/images/cuidado-antes-de-comprar-microfones-para-iniciantes-vale-a-pena-5-erros-que-quas.jpg"
+heroImage: "https://images.pexels.com/photos/15396241/pexels-photo-15396241.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gravação audio"
   - "primeiro-microfone"

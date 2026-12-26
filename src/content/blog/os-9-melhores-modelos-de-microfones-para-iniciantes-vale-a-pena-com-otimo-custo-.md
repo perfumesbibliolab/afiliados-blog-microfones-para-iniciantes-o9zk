@@ -2,7 +2,7 @@
 title: "Os 9 Melhores Modelos de Microfones para Iniciantes vale a pena com Ótimo Custo-Benefício"
 description: "Os 9 Melhores Modelos de Microfones para Iniciantes vale a pena com Ótimo Custo-Benefício"
 pubDate: "2026-12-26"
-heroImage: "/images/os-9-melhores-modelos-de-microfones-para-iniciantes-vale-a-pena-com-otimo-custo-.jpg"
+heroImage: "https://images.pexels.com/photos/8198616/pexels-photo-8198616.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfone"
   - "gravador audio podcasting"

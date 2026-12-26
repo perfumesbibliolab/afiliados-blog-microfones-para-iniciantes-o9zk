@@ -2,7 +2,7 @@
 title: "Como Comparar Especificações de Microfones para Iniciantes vale a pena Sem Confusão"
 description: "Como Comparar Especificações de Microfones para Iniciantes vale a pena Sem Confusão"
 pubDate: "2026-12-26"
-heroImage: "/images/como-comparar-especificacoes-de-microfones-para-iniciantes-vale-a-pena-sem-confu.jpg"
+heroImage: "https://images.pexels.com/photos/39934694/pexels-photo-39934694.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfone"
   - "gravacao_audio"

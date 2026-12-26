@@ -2,7 +2,7 @@
 title: "Como Economizar na Compra de Microfones para Iniciantes vale a pena Sem Abrir Mão da Qualidade"
 description: "Como Economizar na Compra de Microfones para Iniciantes vale a pena Sem Abrir Mão da Qualidade"
 pubDate: "2026-12-26"
-heroImage: "/images/como-economizar-na-compra-de-microfones-para-iniciantes-vale-a-pena-sem-abrir-ma.jpg"
+heroImage: "https://images.pexels.com/photos/10668303/pexels-photo-10668303.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones econômicos"
   - "iniciantes audiovisual"

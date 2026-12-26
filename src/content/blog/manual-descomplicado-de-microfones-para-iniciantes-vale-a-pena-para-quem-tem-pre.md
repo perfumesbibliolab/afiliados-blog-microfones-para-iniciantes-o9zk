@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Microfones para Iniciantes vale a pena para Quem Tem Pressa"
 description: "Manual Descomplicado de Microfones para Iniciantes vale a pena para Quem Tem Pressa"
 pubDate: "2026-12-26"
-heroImage: "/images/manual-descomplicado-de-microfones-para-iniciantes-vale-a-pena-para-quem-tem-pre.jpg"
+heroImage: "https://images.pexels.com/photos/39934694/pexels-photo-39934694.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "manual descomplicado de microfones para iniciantes"
   - "comparativo de microfones baratos"
