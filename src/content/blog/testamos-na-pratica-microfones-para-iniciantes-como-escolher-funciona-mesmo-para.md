@@ -2,7 +2,7 @@
 title: "Testamos na prática: Microfones para Iniciantes como escolher funciona mesmo para home studio?"
 description: "Testamos na prática: Microfones para Iniciantes como escolher funciona mesmo para home studio?"
 pubDate: "2026-12-26"
-heroImage: "/images/testamos-na-pratica-microfones-para-iniciantes-como-escolher-funciona-mesmo-para.jpg"
+heroImage: "https://images.pexels.com/photos/11044635/pexels-photo-11044635.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfones"
   - "home studio"

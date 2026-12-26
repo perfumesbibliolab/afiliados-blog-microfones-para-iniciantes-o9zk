@@ -2,7 +2,7 @@
 title: "Confronto direto: Modelos caros vs baratos em Microfones para Iniciantes como escolher"
 description: "Confronto direto: Modelos caros vs baratos em Microfones para Iniciantes como escolher"
 pubDate: "2026-12-26"
-heroImage: "/images/confronto-direto-modelos-caros-vs-baratos-em-microfones-para-iniciantes-como-esc.jpg"
+heroImage: "https://images.pexels.com/photos/15396241/pexels-photo-15396241.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfone iniciante"
   - "comparativo microfones baratos vs caros"

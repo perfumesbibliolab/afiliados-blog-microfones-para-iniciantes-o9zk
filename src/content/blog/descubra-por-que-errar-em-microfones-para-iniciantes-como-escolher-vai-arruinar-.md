@@ -2,7 +2,7 @@
 title: "Descubra por que errar em Microfones para Iniciantes como escolher vai arruinar seu áudio"
 description: "Escolher o microfone ideal pode ser um desafio para iniciantes. Descubra os erros comuns que comprometem a qualidade do áudio e aprenda como fazer escolhas informadas."
 pubDate: "2026-12-26"
-heroImage: "/images/descubra-por-que-errar-em-microfones-para-iniciantes-como-escolher-vai-arruinar-.jpg"
+heroImage: "https://images.pexels.com/photos/8132521/pexels-photo-8132521.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfones iniciantes"
   - "dicas gravação áudio"

@@ -2,7 +2,7 @@
 title: "Mitos e verdades sobre Microfones para Iniciantes como escolher revelados por especialistas"
 description: "Mitos e verdades sobre Microfones para Iniciantes como escolher revelados por especialistas"
 pubDate: "2026-12-26"
-heroImage: "/images/mitos-e-verdades-sobre-microfones-para-iniciantes-como-escolher-revelados-por-es.jpg"
+heroImage: "https://images.pexels.com/photos/7158579/pexels-photo-7158579.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfone condensador"
   - "microfone dinâmico"

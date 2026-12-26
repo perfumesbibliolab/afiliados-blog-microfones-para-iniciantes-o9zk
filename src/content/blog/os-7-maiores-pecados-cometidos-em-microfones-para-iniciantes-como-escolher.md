@@ -2,7 +2,7 @@
 title: "Os 7 maiores pecados cometidos em Microfones para Iniciantes como escolher"
 description: "Os 7 maiores pecados cometidos em Microfones para Iniciantes como escolher"
 pubDate: "2026-12-26"
-heroImage: "/images/os-7-maiores-pecados-cometidos-em-microfones-para-iniciantes-como-escolher.jpg"
+heroImage: "https://images.pexels.com/photos/9328281/pexels-photo-9328281.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfone"
   - "Gravação de áudio"

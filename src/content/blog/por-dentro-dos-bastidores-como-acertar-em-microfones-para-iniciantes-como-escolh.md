@@ -2,7 +2,7 @@
 title: "Por dentro dos bastidores: Como acertar em Microfones para Iniciantes como escolher de primeira"
 description: "Por dentro dos bastidores: Como acertar em Microfones para Iniciantes como escolher de primeira"
 pubDate: "2026-12-26"
-heroImage: "/images/por-dentro-dos-bastidores-como-acertar-em-microfones-para-iniciantes-como-escolh.jpg"
+heroImage: "https://images.pexels.com/photos/29872936/pexels-photo-29872936.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfones de estúdio"
   - "microfone condensador"

@@ -2,7 +2,7 @@
 title: "Análise definitiva: Microfones para Iniciantes como escolher vale cada centavo?"
 description: "Análise definitiva: Microfones para Iniciantes como escolher vale cada centavo?"
 pubDate: "2026-12-26"
-heroImage: "/images/analise-definitiva-microfones-para-iniciantes-como-escolher-vale-cada-centavo.jpg"
+heroImage: "https://images.pexels.com/photos/6860630/pexels-photo-6860630.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones"
   - "áudio profissional"

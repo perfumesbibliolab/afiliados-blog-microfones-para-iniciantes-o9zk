@@ -2,7 +2,7 @@
 title: "Transforme sua gravação com estas dicas matadoras de Microfones para Iniciantes como escolher"
 description: "Transforme sua gravação com estas dicas matadoras de Microfones para Iniciantes como escolher"
 pubDate: "2026-12-26"
-heroImage: "/images/transforme-sua-gravacao-com-estas-dicas-matadoras-de-microfones-para-iniciantes-.jpg"
+heroImage: "https://images.pexels.com/photos/6860630/pexels-photo-6860630.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones para iniciantes"
   - "dicas matadoras"

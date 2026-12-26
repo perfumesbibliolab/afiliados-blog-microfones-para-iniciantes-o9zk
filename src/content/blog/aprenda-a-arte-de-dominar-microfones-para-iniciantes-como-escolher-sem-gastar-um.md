@@ -2,7 +2,7 @@
 title: "Aprenda a arte de dominar Microfones para Iniciantes como escolher sem gastar uma fortuna"
 description: "Aprenda a arte de dominar Microfones para Iniciantes como escolher sem gastar uma fortuna"
 pubDate: "2026-12-26"
-heroImage: "/images/aprenda-a-arte-de-dominar-microfones-para-iniciantes-como-escolher-sem-gastar-um.jpg"
+heroImage: "https://images.pexels.com/photos/6671405/pexels-photo-6671405.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfone para iniciantes"
   - "comparativo de microfones"

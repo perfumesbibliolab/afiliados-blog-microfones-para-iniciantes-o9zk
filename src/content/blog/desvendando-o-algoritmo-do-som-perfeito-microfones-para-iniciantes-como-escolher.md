@@ -2,7 +2,7 @@
 title: "Desvendando o algoritmo do som perfeito: Microfones para Iniciantes como escolher na prática"
 description: "Desvendando o algoritmo do som perfeito: Microfones para Iniciantes como escolher na prática"
 pubDate: "2026-12-26"
-heroImage: "/images/desvendando-o-algoritmo-do-som-perfeito-microfones-para-iniciantes-como-escolher.jpg"
+heroImage: "https://images.pexels.com/photos/39934694/pexels-photo-39934694.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfone para iniciantes"
   - "escolha do microfone"

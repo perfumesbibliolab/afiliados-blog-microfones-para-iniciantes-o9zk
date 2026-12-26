@@ -2,7 +2,7 @@
 title: "Guia de sobrevivência: Microfones para Iniciantes como escolher para quem não entende nada de som"
 description: "Guia de sobrevivência: Microfones para Iniciantes como escolher para quem não entende nada de som"
 pubDate: "2026-12-26"
-heroImage: "/images/guia-de-sobrevivencia-microfones-para-iniciantes-como-escolher-para-quem-nao-ent.jpg"
+heroImage: "https://images.pexels.com/photos/801459/pexels-photo-801459.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfone"
   - "Guia Iniciante"

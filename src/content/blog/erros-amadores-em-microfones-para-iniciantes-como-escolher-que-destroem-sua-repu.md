@@ -2,7 +2,7 @@
 title: "Erros amadores em Microfones para Iniciantes como escolher que destroem sua reputação online"
 description: "Erros amadores em Microfones para Iniciantes como escolher que destroem sua reputação online"
 pubDate: "2026-12-26"
-heroImage: "/images/erros-amadores-em-microfones-para-iniciantes-como-escolher-que-destroem-sua-repu.jpg"
+heroImage: "https://images.pexels.com/photos/9072288/pexels-photo-9072288.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfone condenser"
   - "mic dinâmico"

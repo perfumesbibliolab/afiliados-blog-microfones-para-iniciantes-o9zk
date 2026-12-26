@@ -2,7 +2,7 @@
 title: "Será que vale a pena seguir as regras tradicionais de Microfones para Iniciantes como escolher?"
 description: "Será que vale a pena seguir as regras tradicionais de Microfones para Iniciantes como escolher?"
 pubDate: "2026-12-26"
-heroImage: "/images/sera-que-vale-a-pena-seguir-as-regras-tradicionais-de-microfones-para-iniciantes.jpg"
+heroImage: "https://images.pexels.com/photos/39934693/pexels-photo-39934693.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones"
   - "Iniciantes"

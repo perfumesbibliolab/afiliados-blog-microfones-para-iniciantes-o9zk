@@ -2,7 +2,7 @@
 title: "Microfones para Iniciantes como escolher: O segredo que os podcasters escondem de você"
 description: "Microfones para Iniciantes como escolher: O segredo que os podcasters escondem de você"
 pubDate: "2026-12-26"
-heroImage: "/images/microfones-para-iniciantes-como-escolher-o-segredo-que-os-podcasters-escondem-de.jpg"
+heroImage: "https://images.pexels.com/photos/7600899/pexels-photo-7600899.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfone para iniciantes"
   - "escolha microfone podcast"

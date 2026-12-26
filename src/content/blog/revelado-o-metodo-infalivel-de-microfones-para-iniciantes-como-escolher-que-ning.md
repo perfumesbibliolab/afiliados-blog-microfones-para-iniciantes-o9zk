@@ -2,7 +2,7 @@
 title: "Revelado: O método infalível de Microfones para Iniciantes como escolher que ninguém te conta"
 description: "Revelado: O método infalível de Microfones para Iniciantes como escolher que ninguém te conta"
 pubDate: "2026-12-26"
-heroImage: "/images/revelado-o-metodo-infalivel-de-microfones-para-iniciantes-como-escolher-que-ning.jpg"
+heroImage: "https://images.pexels.com/photos/33108728/pexels-photo-33108728.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfone iniciante"
   - "escolher micfone"

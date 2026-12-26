@@ -2,7 +2,7 @@
 title: "Como dominar Microfones para Iniciantes como escolher em apenas 5 passos simples"
 description: "Como dominar Microfones para Iniciantes como escolher em apenas 5 passos simples"
 pubDate: "2026-12-26"
-heroImage: "/images/como-dominar-microfones-para-iniciantes-como-escolher-em-apenas-5-passos-simples.jpg"
+heroImage: "https://images.pexels.com/photos/20802525/pexels-photo-20802525.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones Para Iniciantes"
   - "Escolher o Melhor Microfone"

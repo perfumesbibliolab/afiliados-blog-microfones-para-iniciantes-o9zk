@@ -2,7 +2,7 @@
 title: "Por que todo criador de conteúdo erra ao fazer Microfones para Iniciantes como escolher?"
 description: "Por que todo criador de conteúdo erra ao fazer Microfones para Iniciantes como escolher?"
 pubDate: "2026-12-26"
-heroImage: "/images/por-que-todo-criador-de-conteudo-erra-ao-fazer-microfones-para-iniciantes-como-e.jpg"
+heroImage: "https://images.pexels.com/photos/6920044/pexels-photo-6920044.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfone criador de conteúdo"
   - "escolha microfone iniciante"

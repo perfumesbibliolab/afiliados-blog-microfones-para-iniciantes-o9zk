@@ -2,7 +2,7 @@
 title: "Pare de gastar à toa: Microfones para Iniciantes como escolher sem cair em ciladas"
 description: "Pare de gastar à toa: Microfones para Iniciantes como escolher sem cair em ciladas"
 pubDate: "2026-12-26"
-heroImage: "/images/pare-de-gastar-a-toa-microfones-para-iniciantes-como-escolher-sem-cair-em-cilada.jpg"
+heroImage: "https://images.pexels.com/photos/39934694/pexels-photo-39934694.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones para iniciantes"
   - "Escolha do primeiro microfone"
