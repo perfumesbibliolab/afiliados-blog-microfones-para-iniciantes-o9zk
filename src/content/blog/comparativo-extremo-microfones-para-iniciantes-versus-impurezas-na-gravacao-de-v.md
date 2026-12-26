@@ -2,7 +2,7 @@
 title: "Comparativo extremo: Microfones para iniciantes versus impurezas na gravação de voz em 2024"
 description: "Comparativo extremo: Microfones para iniciantes versus impurezas na gravação de voz em 2024"
 pubDate: "2026-12-26"
-heroImage: "/images/comparativo-extremo-microfones-para-iniciantes-versus-impurezas-na-gravacao-de-v.jpg"
+heroImage: "https://images.pexels.com/photos/41555617/pexels-photo-41555617.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfone"
   - "gravacao de voz"

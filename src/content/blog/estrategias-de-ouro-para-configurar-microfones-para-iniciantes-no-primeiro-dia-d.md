@@ -2,7 +2,7 @@
 title: "Estratégias de ouro para configurar microfones para iniciantes no primeiro dia de uso"
 description: "Estratégias de ouro para configurar microfones para iniciantes no primeiro dia de uso"
 pubDate: "2026-12-26"
-heroImage: "/images/estrategias-de-ouro-para-configurar-microfones-para-iniciantes-no-primeiro-dia-d.jpg"
+heroImage: "https://images.pexels.com/photos/6860630/pexels-photo-6860630.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones para iniciantes"
   - "configuração de áudio"

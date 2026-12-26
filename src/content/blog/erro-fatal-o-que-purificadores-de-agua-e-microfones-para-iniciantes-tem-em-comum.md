@@ -2,7 +2,7 @@
 title: "Erro fatal: O que purificadores de água e microfones para iniciantes têm em comum no seu orçamento?"
 description: "Erro fatal: O que purificadores de água e microfones para iniciantes têm em comum no seu orçamento?"
 pubDate: "2026-12-26"
-heroImage: "/images/erro-fatal-o-que-purificadores-de-agua-e-microfones-para-iniciantes-tem-em-comum.jpg"
+heroImage: "https://images.pexels.com/photos/3984791/pexels-photo-3984791.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua"
   - "microfones-iniciantes"

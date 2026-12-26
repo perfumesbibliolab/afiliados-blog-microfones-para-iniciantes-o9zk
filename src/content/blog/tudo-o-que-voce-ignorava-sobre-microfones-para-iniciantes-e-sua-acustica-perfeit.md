@@ -2,7 +2,7 @@
 title: "Tudo o que você ignorava sobre microfones para iniciantes e sua acústica perfeita"
 description: "Tudo o que você ignorava sobre microfones para iniciantes e sua acústica perfeita"
 pubDate: "2026-12-26"
-heroImage: "/images/tudo-o-que-voce-ignorava-sobre-microfones-para-iniciantes-e-sua-acustica-perfeit.jpg"
+heroImage: "https://images.pexels.com/photos/29124147/pexels-photo-29124147.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones"
   - "Acústica"

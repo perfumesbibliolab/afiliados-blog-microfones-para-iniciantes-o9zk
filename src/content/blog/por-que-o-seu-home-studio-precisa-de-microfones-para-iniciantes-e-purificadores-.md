@@ -2,7 +2,7 @@
 title: "Por que o seu home studio precisa de microfones para iniciantes e purificadores de água na mesma bancada?"
 description: "Descubra por que o seu home studio deve contar com microfones para iniciantes e purificadores de água. Entenda os benefícios práticos desta combinação perfeita!"
 pubDate: "2026-12-26"
-heroImage: "/images/por-que-o-seu-home-studio-precisa-de-microfones-para-iniciantes-e-purificadores-.jpg"
+heroImage: "https://images.pexels.com/photos/31726550/pexels-photo-31726550.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "home-studio"
   - "equipamentos-de-audio"

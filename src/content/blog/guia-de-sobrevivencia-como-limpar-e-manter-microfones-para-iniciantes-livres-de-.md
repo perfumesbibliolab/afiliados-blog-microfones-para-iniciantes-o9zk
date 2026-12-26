@@ -2,7 +2,7 @@
 title: "Guia de sobrevivência: Como limpar e manter microfones para iniciantes livres de chiados"
 description: "Guia de sobrevivência: Como limpar e manter microfones para iniciantes livres de chiados"
 pubDate: "2026-12-26"
-heroImage: "/images/guia-de-sobrevivencia-como-limpar-e-manter-microfones-para-iniciantes-livres-de-.jpg"
+heroImage: "https://images.pexels.com/photos/4155969/pexels-photo-4155969.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "limpeza de microfone"
   - "reduzir chiado"

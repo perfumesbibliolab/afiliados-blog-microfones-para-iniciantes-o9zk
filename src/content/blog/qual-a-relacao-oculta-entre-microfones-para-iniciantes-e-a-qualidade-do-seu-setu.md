@@ -2,7 +2,7 @@
 title: "Qual a relação oculta entre microfones para iniciantes e a qualidade do seu setup de áudio?"
 description: "Qual a relação oculta entre microfones para iniciantes e a qualidade do seu setup de áudio?"
 pubDate: "2026-12-26"
-heroImage: "/images/qual-a-relacao-oculta-entre-microfones-para-iniciantes-e-a-qualidade-do-seu-setu.jpg"
+heroImage: "https://images.pexels.com/photos/41555644/pexels-photo-41555644.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "audio setup"
   - "microfone iniciante"

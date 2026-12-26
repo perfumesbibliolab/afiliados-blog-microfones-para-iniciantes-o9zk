@@ -2,7 +2,7 @@
 title: "Análise técnica: Os melhores microfones para iniciantes testados em ambiente de alta umidade"
 description: "Análise técnica: Os melhores microfones para iniciantes testados em ambiente de alta umidade"
 pubDate: "2026-12-26"
-heroImage: "/images/analise-tecnica-os-melhores-microfones-para-iniciantes-testados-em-ambiente-de-a.jpg"
+heroImage: "https://images.pexels.com/photos/8132521/pexels-photo-8132521.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfone resistente à umidade"
   - "gravação em ambientes úmidos"

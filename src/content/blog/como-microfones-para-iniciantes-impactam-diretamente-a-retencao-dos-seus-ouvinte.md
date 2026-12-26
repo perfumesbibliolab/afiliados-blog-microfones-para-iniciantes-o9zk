@@ -2,7 +2,7 @@
 title: "Como microfones para iniciantes impactam diretamente a retenção dos seus ouvintes no YouTube"
 description: "Como microfones para iniciantes impactam diretamente a retenção dos seus ouvintes no YouTube"
 pubDate: "2026-12-26"
-heroImage: "/images/como-microfones-para-iniciantes-impactam-diretamente-a-retencao-dos-seus-ouvinte.jpg"
+heroImage: "https://images.pexels.com/photos/8132809/pexels-photo-8132809.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "como"
   - "microfones"

@@ -2,7 +2,7 @@
 title: "Passo a passo para calibrar microfones para iniciantes e eliminar ruídos indesejados"
 description: "Passo a passo para calibrar microfones para iniciantes e eliminar ruídos indesejados"
 pubDate: "2026-12-26"
-heroImage: "/images/passo-a-passo-para-calibrar-microfones-para-iniciantes-e-eliminar-ruidos-indesej.jpg"
+heroImage: "https://images.pexels.com/photos/39934696/pexels-photo-39934696.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "calibração microfone"
   - "eliminar ruídos indesejados"

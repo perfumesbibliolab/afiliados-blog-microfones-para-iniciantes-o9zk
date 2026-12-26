@@ -2,7 +2,7 @@
 title: "Panorama atual do mercado: Onde encontrar microfones para iniciantes com custo-benefício real"
 description: "Panorama atual do mercado: Onde encontrar microfones para iniciantes com custo-benefício real"
 pubDate: "2026-12-26"
-heroImage: "/images/panorama-atual-do-mercado-onde-encontrar-microfones-para-iniciantes-com-custo-be.jpg"
+heroImage: "https://images.pexels.com/photos/755416/pexels-photo-755416.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "áudio profissional"
   - "equipamento para estúdios"

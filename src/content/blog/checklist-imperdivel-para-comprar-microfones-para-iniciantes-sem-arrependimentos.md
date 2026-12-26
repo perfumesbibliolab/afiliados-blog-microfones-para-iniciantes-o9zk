@@ -2,7 +2,7 @@
 title: "Checklist imperdível para comprar microfones para iniciantes sem arrependimentos"
 description: "Checklist imperdível para comprar microfones para iniciantes sem arrependimentos"
 pubDate: "2026-12-26"
-heroImage: "/images/checklist-imperdivel-para-comprar-microfones-para-iniciantes-sem-arrependimentos.jpg"
+heroImage: "https://images.pexels.com/photos/39934688/pexels-photo-39934688.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfones"
   - "compras inteligentes"

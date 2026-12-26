@@ -2,7 +2,7 @@
 title: "Mitos e verdades sobre microfones para iniciantes na era do streaming e da água purificada"
 description: "Mitos e verdades sobre microfones para iniciantes na era do streaming e da água purificada"
 pubDate: "2026-12-26"
-heroImage: "/images/mitos-e-verdades-sobre-microfones-para-iniciantes-na-era-do-streaming-e-da-agua-.jpg"
+heroImage: "https://images.pexels.com/photos/15838200/pexels-photo-15838200.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "streaming"
   - "equipamento profissional"

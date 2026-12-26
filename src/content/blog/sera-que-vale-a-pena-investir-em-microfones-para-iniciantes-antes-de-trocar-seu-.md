@@ -2,7 +2,7 @@
 title: "Será que vale a pena investir em microfones para iniciantes antes de trocar seu purificador de água?"
 description: "Será que vale a pena investir em microfones para iniciantes antes de trocar seu purificador de água?"
 pubDate: "2026-12-26"
-heroImage: "/images/sera-que-vale-a-pena-investir-em-microfones-para-iniciantes-antes-de-trocar-seu-.jpg"
+heroImage: "https://images.pexels.com/photos/8132521/pexels-photo-8132521.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfone"
   - "purificador de água"

@@ -2,7 +2,7 @@
 title: "Descubra como microfones para iniciantes transformam gravações caseiras em produções cristalinas"
 description: "Descubra como microfones para iniciantes transformam gravações caseiras em produções cristalinas"
 pubDate: "2026-12-26"
-heroImage: "/images/descubra-como-microfones-para-iniciantes-transformam-gravacoes-caseiras-em-produ.jpg"
+heroImage: "https://images.pexels.com/photos/13235224/pexels-photo-13235224.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfones"
   - "gravação áudio"

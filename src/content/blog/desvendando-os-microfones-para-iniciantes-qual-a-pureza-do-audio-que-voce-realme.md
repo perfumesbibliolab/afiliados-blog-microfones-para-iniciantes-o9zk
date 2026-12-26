@@ -2,7 +2,7 @@
 title: "Desvendando os microfones para iniciantes: Qual a pureza do áudio que você realmente consome?"
 description: "Desvendando os microfones para iniciantes: Qual a pureza do áudio que você realmente consome?"
 pubDate: "2026-12-26"
-heroImage: "/images/desvendando-os-microfones-para-iniciantes-qual-a-pureza-do-audio-que-voce-realme.jpg"
+heroImage: "https://images.pexels.com/photos/36025679/pexels-photo-36025679.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones iniciantes"
   - "gravação audio profissional"

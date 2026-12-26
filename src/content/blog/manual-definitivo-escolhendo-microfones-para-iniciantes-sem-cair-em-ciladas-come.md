@@ -2,7 +2,7 @@
 title: "Manual definitivo: Escolhendo microfones para iniciantes sem cair em ciladas comerciais"
 description: "Manual definitivo: Escolhendo microfones para iniciantes sem cair em ciladas comerciais"
 pubDate: "2026-12-26"
-heroImage: "/images/manual-definitivo-escolhendo-microfones-para-iniciantes-sem-cair-em-ciladas-come.jpg"
+heroImage: "https://images.pexels.com/photos/29975068/pexels-photo-29975068.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones"
   - "Iniciantes"

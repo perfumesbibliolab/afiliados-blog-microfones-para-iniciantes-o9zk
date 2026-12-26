@@ -2,7 +2,7 @@
 title: "Desafio de 7 dias: Maximizando o desempenho de microfones para iniciantes sem gastar mais"
 description: "Desafio de 7 dias: Maximizando o desempenho de microfones para iniciantes sem gastar mais"
 pubDate: "2026-12-26"
-heroImage: "/images/desafio-de-7-dias-maximizando-o-desempenho-de-microfones-para-iniciantes-sem-gas.jpg"
+heroImage: "https://images.pexels.com/photos/801459/pexels-photo-801459.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfone acessível"
   - "desempenho de áudio"

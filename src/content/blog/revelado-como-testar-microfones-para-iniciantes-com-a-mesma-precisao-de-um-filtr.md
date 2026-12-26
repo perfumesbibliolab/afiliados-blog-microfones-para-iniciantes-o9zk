@@ -2,7 +2,7 @@
 title: "Revelado: Como testar microfones para iniciantes com a mesma precisão de um filtro moderno"
 description: "Revelado: Como testar microfones para iniciantes com a mesma precisão de um filtro moderno"
 pubDate: "2026-12-26"
-heroImage: "/images/revelado-como-testar-microfones-para-iniciantes-com-a-mesma-precisao-de-um-filtr.jpg"
+heroImage: "https://images.pexels.com/photos/33108728/pexels-photo-33108728.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfones"
   - "testar-microfone"
