@@ -2,7 +2,7 @@
 title: "Tudo o que você precisa saber sobre Microfones para Iniciantes melhores marcas antes de pagar"
 description: "Tudo o que você precisa saber sobre Microfones para Iniciantes melhores marcas antes de pagar"
 pubDate: "2026-12-26"
-heroImage: "/images/tudo-o-que-voce-precisa-saber-sobre-microfones-para-iniciantes-melhores-marcas-a.jpg"
+heroImage: "https://images.pexels.com/photos/29124147/pexels-photo-29124147.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfone"
   - "Audio-Technica AT2020"

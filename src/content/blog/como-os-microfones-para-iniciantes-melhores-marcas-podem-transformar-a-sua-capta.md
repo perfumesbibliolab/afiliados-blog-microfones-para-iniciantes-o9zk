@@ -2,7 +2,7 @@
 title: "Como os Microfones para Iniciantes melhores marcas podem transformar a sua captação de áudio"
 description: "Como os Microfones para Iniciantes melhores marcas podem transformar a sua captação de áudio"
 pubDate: "2026-12-26"
-heroImage: "/images/como-os-microfones-para-iniciantes-melhores-marcas-podem-transformar-a-sua-capta.jpg"
+heroImage: "https://images.pexels.com/photos/801459/pexels-photo-801459.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfone"
   - "áudio profissional"

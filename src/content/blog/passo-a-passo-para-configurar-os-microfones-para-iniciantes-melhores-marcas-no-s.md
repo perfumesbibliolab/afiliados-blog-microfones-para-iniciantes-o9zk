@@ -2,7 +2,7 @@
 title: "Passo a passo para configurar os Microfones para Iniciantes melhores marcas no seu setup"
 description: "Passo a passo para configurar os Microfones para Iniciantes melhores marcas no seu setup"
 pubDate: "2026-12-26"
-heroImage: "/images/passo-a-passo-para-configurar-os-microfones-para-iniciantes-melhores-marcas-no-s.jpg"
+heroImage: "https://images.pexels.com/photos/36025679/pexels-photo-36025679.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfone iniciante"
   - "melhor marca microfone"

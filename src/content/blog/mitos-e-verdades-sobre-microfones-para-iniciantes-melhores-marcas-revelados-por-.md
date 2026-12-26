@@ -2,7 +2,7 @@
 title: "Mitos e verdades sobre Microfones para Iniciantes melhores marcas revelados por especialistas"
 description: "Mitos e verdades sobre Microfones para Iniciantes melhores marcas revelados por especialistas"
 pubDate: "2026-12-26"
-heroImage: "/images/mitos-e-verdades-sobre-microfones-para-iniciantes-melhores-marcas-revelados-por-.jpg"
+heroImage: "https://images.pexels.com/photos/9044287/pexels-photo-9044287.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones"
   - "Gravação áudio"

@@ -2,7 +2,7 @@
 title: "Checklist definitivo para audição e teste de Microfones para Iniciantes melhores marcas"
 description: "Checklist definitivo para audição e teste de Microfones para Iniciantes melhores marcas"
 pubDate: "2026-12-26"
-heroImage: "/images/checklist-definitivo-para-audicao-e-teste-de-microfones-para-iniciantes-melhores.jpg"
+heroImage: "https://images.pexels.com/photos/39934693/pexels-photo-39934693.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones"
   - "Gravação áudio"
