@@ -2,7 +2,7 @@
 title: "Tudo o que você precisa dominar usando o Microfones para Iniciantes guia de compra correto"
 description: "Tudo o que você precisa dominar usando o Microfones para Iniciantes guia de compra correto"
 pubDate: "2026-12-26"
-heroImage: "/images/tudo-o-que-voce-precisa-dominar-usando-o-microfones-para-iniciantes-guia-de-comp.jpg"
+heroImage: "https://images.pexels.com/photos/210777/pexels-photo-210777.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones para iniciantes"
   - "guia de compra"

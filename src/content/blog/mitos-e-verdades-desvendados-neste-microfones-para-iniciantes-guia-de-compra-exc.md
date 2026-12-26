@@ -2,7 +2,7 @@
 title: "Mitos e verdades desvendados neste Microfones para Iniciantes guia de compra exclusivo"
 description: "Mitos e verdades desvendados neste Microfones para Iniciantes guia de compra exclusivo"
 pubDate: "2026-12-26"
-heroImage: "/images/mitos-e-verdades-desvendados-neste-microfones-para-iniciantes-guia-de-compra-exc.jpg"
+heroImage: "https://images.pexels.com/photos/8132521/pexels-photo-8132521.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones para iniciantes"
   - "escolha de microfone"

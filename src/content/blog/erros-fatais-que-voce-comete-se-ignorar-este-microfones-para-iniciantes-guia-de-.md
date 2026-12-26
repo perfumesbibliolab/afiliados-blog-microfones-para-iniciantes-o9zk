@@ -2,7 +2,7 @@
 title: "Erros fatais que você comete se ignorar este Microfones para Iniciantes guia de compra"
 description: "Erros fatais que você comete se ignorar este Microfones para Iniciantes guia de compra"
 pubDate: "2026-12-26"
-heroImage: "/images/erros-fatais-que-voce-comete-se-ignorar-este-microfones-para-iniciantes-guia-de-.jpg"
+heroImage: "https://images.pexels.com/photos/6671687/pexels-photo-6671687.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones iniciantes"
   - "dicas compra microfone"

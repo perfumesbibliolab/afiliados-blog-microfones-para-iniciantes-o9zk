@@ -2,7 +2,7 @@
 title: "Paradigmas quebrados: Repensando o Microfones para Iniciantes guia de compra atual"
 description: "Paradigmas quebrados: Repensando o Microfones para Iniciantes guia de compra atual"
 pubDate: "2026-12-26"
-heroImage: "/images/paradigmas-quebrados-repensando-o-microfones-para-iniciantes-guia-de-compra-atua.jpg"
+heroImage: "https://images.pexels.com/photos/9044287/pexels-photo-9044287.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones para iniciantes"
   - "guia de compra"

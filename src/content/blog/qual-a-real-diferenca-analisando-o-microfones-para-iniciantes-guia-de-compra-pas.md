@@ -2,7 +2,7 @@
 title: "Qual a real diferença? Analisando o Microfones para Iniciantes guia de compra passo a passo"
 description: "Qual a real diferença? Analisando o Microfones para Iniciantes guia de compra passo a passo"
 pubDate: "2026-12-26"
-heroImage: "/images/qual-a-real-diferenca-analisando-o-microfones-para-iniciantes-guia-de-compra-pas.jpg"
+heroImage: "https://images.pexels.com/photos/14540993/pexels-photo-14540993.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones para iniciantes"
   - "Guia completo sobre compra de microfones"

@@ -2,7 +2,7 @@
 title: "Como escolher sem medo seguindo este Microfones para Iniciantes guia de compra definitivo"
 description: "Como escolher sem medo seguindo este Microfones para Iniciantes guia de compra definitivo"
 pubDate: "2026-12-26"
-heroImage: "/images/como-escolher-sem-medo-seguindo-este-microfones-para-iniciantes-guia-de-compra-d.jpg"
+heroImage: "https://images.pexels.com/photos/8132521/pexels-photo-8132521.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones"
   - "Gravação áudio"

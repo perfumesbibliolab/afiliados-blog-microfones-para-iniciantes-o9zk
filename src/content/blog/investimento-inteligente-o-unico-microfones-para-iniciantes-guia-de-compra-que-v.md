@@ -2,7 +2,7 @@
 title: "Investimento inteligente: O único Microfones para Iniciantes guia de compra que você lerá"
 description: "Investimento inteligente: O único Microfones para Iniciantes guia de compra que você lerá"
 pubDate: "2026-12-26"
-heroImage: "/images/investimento-inteligente-o-unico-microfones-para-iniciantes-guia-de-compra-que-v.jpg"
+heroImage: "https://images.pexels.com/photos/12564395/pexels-photo-12564395.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfone"
   - "Iniciantes"

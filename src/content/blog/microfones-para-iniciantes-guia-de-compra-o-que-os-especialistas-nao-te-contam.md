@@ -2,7 +2,7 @@
 title: "Microfones para Iniciantes guia de compra: O que os especialistas não te contam"
 description: "Microfones para Iniciantes guia de compra: O que os especialistas não te contam"
 pubDate: "2026-12-26"
-heroImage: "/images/microfones-para-iniciantes-guia-de-compra-o-que-os-especialistas-nao-te-contam.jpg"
+heroImage: "https://images.pexels.com/photos/8198616/pexels-photo-8198616.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfone para iniciantes"
   - "dicas sobre áudio"

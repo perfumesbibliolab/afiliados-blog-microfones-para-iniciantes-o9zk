@@ -2,7 +2,7 @@
 title: "Será que vale a pena? Uma análise brutal deste Microfones para Iniciantes guia de compra"
 description: "Será que vale a pena? Uma análise brutal deste Microfones para Iniciantes guia de compra"
 pubDate: "2026-12-26"
-heroImage: "/images/sera-que-vale-a-pena-uma-analise-brutal-deste-microfones-para-iniciantes-guia-de.jpg"
+heroImage: "https://images.pexels.com/photos/20802525/pexels-photo-20802525.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones"
   - "Gravação de áudio"
