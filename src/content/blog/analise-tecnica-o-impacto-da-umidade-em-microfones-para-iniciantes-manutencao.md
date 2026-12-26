@@ -2,7 +2,7 @@
 title: "Análise técnica: o impacto da umidade em Microfones para Iniciantes manutenção"
 description: "Análise técnica: o impacto da umidade em Microfones para Iniciantes manutenção"
 pubDate: "2026-12-26"
-heroImage: "/images/analise-tecnica-o-impacto-da-umidade-em-microfones-para-iniciantes-manutencao.jpg"
+heroImage: "https://images.pexels.com/photos/23657254/pexels-photo-23657254.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfone resistente à umidade"
   - "manutenção de microfones"

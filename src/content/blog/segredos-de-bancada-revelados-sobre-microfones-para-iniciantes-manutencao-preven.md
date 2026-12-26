@@ -2,7 +2,7 @@
 title: "Segredos de bancada revelados sobre Microfones para Iniciantes manutenção preventiva"
 description: "Segredos de bancada revelados sobre Microfones para Iniciantes manutenção preventiva"
 pubDate: "2026-12-26"
-heroImage: "/images/segredos-de-bancada-revelados-sobre-microfones-para-iniciantes-manutencao-preven.jpg"
+heroImage: "https://images.pexels.com/photos/9044287/pexels-photo-9044287.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones para iniciantes"
   - "Manutenção de equipamentos audiovisuais"

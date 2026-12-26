@@ -2,7 +2,7 @@
 title: "Microfones para Iniciantes manutenção: quando é hora de trocar em vez de consertar?"
 description: "Microfones para Iniciantes manutenção: quando é hora de trocar em vez de consertar?"
 pubDate: "2026-12-26"
-heroImage: "/images/microfones-para-iniciantes-manutencao-quando-e-hora-de-trocar-em-vez-de-conserta.jpg"
+heroImage: "https://images.pexels.com/photos/4792521/pexels-photo-4792521.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfone"
   - "Manutenção"

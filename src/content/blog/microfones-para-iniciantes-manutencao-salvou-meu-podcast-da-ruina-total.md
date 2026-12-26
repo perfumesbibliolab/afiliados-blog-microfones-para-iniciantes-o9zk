@@ -2,7 +2,7 @@
 title: "Microfones para Iniciantes manutenção salvou meu podcast da ruína total"
 description: "Microfones para Iniciantes manutenção salvou meu podcast da ruína total"
 pubDate: "2026-12-26"
-heroImage: "/images/microfones-para-iniciantes-manutencao-salvou-meu-podcast-da-ruina-total.jpg"
+heroImage: "https://images.pexels.com/photos/14772068/pexels-photo-14772068.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfone para podcast"
   - "manutenção de microfone"

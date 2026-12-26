@@ -2,7 +2,7 @@
 title: "Microfones para Iniciantes manutenção: passo a passo para iniciantes sem experiência técnica"
 description: "Microfones para Iniciantes manutenção: passo a passo para iniciantes sem experiência técnica"
 pubDate: "2026-12-26"
-heroImage: "/images/microfones-para-iniciantes-manutencao-passo-a-passo-para-iniciantes-sem-experien.jpg"
+heroImage: "https://images.pexels.com/photos/18653022/pexels-photo-18653022.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "manutenção de microfone"
   - "dicas de áudio"

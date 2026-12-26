@@ -2,7 +2,7 @@
 title: "Desvendando os segredos de Microfones para Iniciantes manutenção sem danificar a cápsula"
 description: "Desvendando os segredos de Microfones para Iniciantes manutenção sem danificar a cápsula"
 pubDate: "2026-12-26"
-heroImage: "/images/desvendando-os-segredos-de-microfones-para-iniciantes-manutencao-sem-danificar-a.jpg"
+heroImage: "https://images.pexels.com/photos/39934693/pexels-photo-39934693.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfone"
   - "manutenção de equipamentos audiovisuais"

@@ -2,7 +2,7 @@
 title: "Guia rápido de Microfones para Iniciantes manutenção para quem tem pressa"
 description: "Guia rápido de Microfones para Iniciantes manutenção para quem tem pressa"
 pubDate: "2026-12-26"
-heroImage: "/images/guia-rapido-de-microfones-para-iniciantes-manutencao-para-quem-tem-pressa.jpg"
+heroImage: "https://images.pexels.com/photos/7694695/pexels-photo-7694695.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "guia"
   - "rapido"

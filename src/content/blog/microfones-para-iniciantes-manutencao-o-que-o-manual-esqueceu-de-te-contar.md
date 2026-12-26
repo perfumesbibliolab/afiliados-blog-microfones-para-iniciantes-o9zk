@@ -2,7 +2,7 @@
 title: "Microfones para Iniciantes manutenção: o que o manual esqueceu de te contar"
 description: "Microfones para Iniciantes manutenção: o que o manual esqueceu de te contar"
 pubDate: "2026-12-26"
-heroImage: "/images/microfones-para-iniciantes-manutencao-o-que-o-manual-esqueceu-de-te-contar.jpg"
+heroImage: "https://images.pexels.com/photos/164928/pexels-photo-164928.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfones para iniciantes"
   - "dicas de manutenção"

@@ -2,7 +2,7 @@
 title: "Microfones para Iniciantes manutenção: o manual definitivo que os fabricantes não mostram"
 description: "Microfones para Iniciantes manutenção: o manual definitivo que os fabricantes não mostram"
 pubDate: "2026-12-26"
-heroImage: "/images/microfones-para-iniciantes-manutencao-o-manual-definitivo-que-os-fabricantes-nao.jpg"
+heroImage: "https://images.pexels.com/photos/14357231/pexels-photo-14357231.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfone iniciante"
   - "manutenção microfone"

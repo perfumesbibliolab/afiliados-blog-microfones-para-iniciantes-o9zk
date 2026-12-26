@@ -2,7 +2,7 @@
 title: "Checklist semanal de Microfones para Iniciantes manutenção para criadores de conteúdo"
 description: "Checklist semanal de Microfones para Iniciantes manutenção para criadores de conteúdo"
 pubDate: "2026-12-26"
-heroImage: "/images/checklist-semanal-de-microfones-para-iniciantes-manutencao-para-criadores-de-con.jpg"
+heroImage: "https://images.pexels.com/photos/6919974/pexels-photo-6919974.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "manutencao-microfone-iniciantes"
   - "checklist-criadores-conteudo"

@@ -2,7 +2,7 @@
 title: "Por dentro do processo de Microfones para Iniciantes manutenção para durabilidade máxima"
 description: "Por dentro do processo de Microfones para Iniciantes manutenção para durabilidade máxima"
 pubDate: "2026-12-26"
-heroImage: "/images/por-dentro-do-processo-de-microfones-para-iniciantes-manutencao-para-durabilidad.jpg"
+heroImage: "https://images.pexels.com/photos/27357322/pexels-photo-27357322.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones"
   - "Manutenção"

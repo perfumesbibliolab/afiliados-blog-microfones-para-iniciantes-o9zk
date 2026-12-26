@@ -2,7 +2,7 @@
 title: "Microfones para Iniciantes manutenção: evite estes 3 desastres na primeira limpeza"
 description: "Microfones para Iniciantes manutenção: evite estes 3 desastres na primeira limpeza"
 pubDate: "2026-12-26"
-heroImage: "/images/microfones-para-iniciantes-manutencao-evite-estes-3-desastres-na-primeira-limpez.jpg"
+heroImage: "https://images.pexels.com/photos/6920046/pexels-photo-6920046.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "limpeza de microfone"
   - "manutenção de equipamentos sonoros"

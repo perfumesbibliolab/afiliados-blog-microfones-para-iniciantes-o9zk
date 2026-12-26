@@ -2,7 +2,7 @@
 title: "Microfones para Iniciantes manutenção e a relação secreta com a pureza do ar e do som"
 description: "Microfones para Iniciantes manutenção e a relação secreta com a pureza do ar e do som"
 pubDate: "2026-12-26"
-heroImage: "/images/microfones-para-iniciantes-manutencao-e-a-relacao-secreta-com-a-pureza-do-ar-e-d.jpg"
+heroImage: "https://images.pexels.com/photos/4155969/pexels-photo-4155969.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfones"
   - "para"

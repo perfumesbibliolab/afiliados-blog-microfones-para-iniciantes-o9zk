@@ -2,7 +2,7 @@
 title: "Microfones para Iniciantes manutenção: transformando equipamento barato em som profissional"
 description: "Microfones para Iniciantes manutenção: transformando equipamento barato em som profissional"
 pubDate: "2026-12-26"
-heroImage: "/images/microfones-para-iniciantes-manutencao-transformando-equipamento-barato-em-som-pr.jpg"
+heroImage: "https://images.pexels.com/photos/8132521/pexels-photo-8132521.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfone barato"
   - "manutenção audio"

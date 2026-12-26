@@ -2,7 +2,7 @@
 title: "Testei 5 métodos de Microfones para Iniciantes manutenção e este foi o resultado"
 description: "Testei 5 métodos de Microfones para Iniciantes manutenção e este foi o resultado"
 pubDate: "2026-12-26"
-heroImage: "/images/testei-5-metodos-de-microfones-para-iniciantes-manutencao-e-este-foi-o-resultado.jpg"
+heroImage: "https://images.pexels.com/photos/13985277/pexels-photo-13985277.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "manutencao-microfone-iniciantes"
   - "limpeza-microfone-profissional"

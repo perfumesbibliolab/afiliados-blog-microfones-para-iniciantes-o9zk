@@ -2,7 +2,7 @@
 title: "Erros que todo estúdio comete ao fazer Microfones para Iniciantes manutenção"
 description: "Erros que todo estúdio comete ao fazer Microfones para Iniciantes manutenção"
 pubDate: "2026-12-26"
-heroImage: "/images/erros-que-todo-estudio-comete-ao-fazer-microfones-para-iniciantes-manutencao.jpg"
+heroImage: "https://images.pexels.com/photos/8198616/pexels-photo-8198616.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "manutenção de equipamentos"
   - "cuidados com o microfone"

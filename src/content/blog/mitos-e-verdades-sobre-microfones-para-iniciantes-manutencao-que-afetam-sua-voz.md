@@ -2,7 +2,7 @@
 title: "Mitos e verdades sobre Microfones para Iniciantes manutenção que afetam sua voz"
 description: "Mitos e verdades sobre Microfones para Iniciantes manutenção que afetam sua voz"
 pubDate: "2026-12-26"
-heroImage: "/images/mitos-e-verdades-sobre-microfones-para-iniciantes-manutencao-que-afetam-sua-voz.jpg"
+heroImage: "https://images.pexels.com/photos/36025679/pexels-photo-36025679.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "iniciantes-microfones-para-iniciantes-manutenção-de-microfone-gravações-profissionais-segurança-audio"
 ---

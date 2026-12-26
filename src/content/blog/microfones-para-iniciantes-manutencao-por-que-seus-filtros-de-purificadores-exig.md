@@ -2,7 +2,7 @@
 title: "Microfones para Iniciantes manutenção: por que seus filtros de purificadores exigem cuidados parecidos?"
 description: "Microfones para Iniciantes manutenção: por que seus filtros de purificadores exigem cuidados parecidos?"
 pubDate: "2026-12-26"
-heroImage: "/images/microfones-para-iniciantes-manutencao-por-que-seus-filtros-de-purificadores-exig.jpg"
+heroImage: "https://images.pexels.com/photos/8132521/pexels-photo-8132521.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "manutenção de equipamentos"
   - "limpeza de microfones"

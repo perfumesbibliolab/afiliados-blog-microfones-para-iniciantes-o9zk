@@ -2,7 +2,7 @@
 title: "Salva-vidas: como aplicar Microfones para Iniciantes manutenção com itens que você tem em casa"
 description: "Salva-vidas: como aplicar Microfones para Iniciantes manutenção com itens que você tem em casa"
 pubDate: "2026-12-26"
-heroImage: "/images/salva-vidas-como-aplicar-microfones-para-iniciantes-manutencao-com-itens-que-voc.jpg"
+heroImage: "https://images.pexels.com/photos/7694695/pexels-photo-7694695.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfone para iniciantes"
   - "dicas de limpeza"
