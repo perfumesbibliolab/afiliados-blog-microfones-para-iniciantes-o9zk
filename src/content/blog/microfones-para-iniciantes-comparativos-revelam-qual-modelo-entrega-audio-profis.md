@@ -2,7 +2,7 @@
 title: "Microfones para Iniciantes comparativos revelam qual modelo entrega áudio profissional sem gastar muito"
 description: "Microfones para Iniciantes comparativos revelam qual modelo entrega áudio profissional sem gastar muito"
 pubDate: "2026-12-26"
-heroImage: "/images/microfones-para-iniciantes-comparativos-revelam-qual-modelo-entrega-audio-profis.jpg"
+heroImage: "https://images.pexels.com/photos/8198616/pexels-photo-8198616.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones condensadores"
   - "microfone dinâmico"

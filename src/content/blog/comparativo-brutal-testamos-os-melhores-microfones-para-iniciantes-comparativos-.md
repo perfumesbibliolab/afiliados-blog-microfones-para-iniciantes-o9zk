@@ -2,7 +2,7 @@
 title: "Comparativo brutal: testamos os melhores Microfones para Iniciantes comparativos lado a lado"
 description: "Comparativo brutal: testamos os melhores Microfones para Iniciantes comparativos lado a lado"
 pubDate: "2026-12-26"
-heroImage: "/images/comparativo-brutal-testamos-os-melhores-microfones-para-iniciantes-comparativos-.jpg"
+heroImage: "https://images.pexels.com/photos/9486768/pexels-photo-9486768.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "comparativo"
   - "brutal"

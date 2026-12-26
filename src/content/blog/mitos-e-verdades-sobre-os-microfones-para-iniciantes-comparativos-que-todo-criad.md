@@ -2,7 +2,7 @@
 title: "Mitos e verdades sobre os Microfones para Iniciantes comparativos que todo criador precisa saber"
 description: "Mitos e verdades sobre os Microfones para Iniciantes comparativos que todo criador precisa saber"
 pubDate: "2026-12-26"
-heroImage: "/images/mitos-e-verdades-sobre-os-microfones-para-iniciantes-comparativos-que-todo-criad.jpg"
+heroImage: "https://images.pexels.com/photos/6920038/pexels-photo-6920038.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfone iniciante"
   - "comparativo microfones"

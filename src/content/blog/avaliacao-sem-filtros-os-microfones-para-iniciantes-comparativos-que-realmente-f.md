@@ -2,7 +2,7 @@
 title: "Avaliação sem filtros: os Microfones para Iniciantes comparativos que realmente funcionam"
 description: "Avaliação sem filtros: os Microfones para Iniciantes comparativos que realmente funcionam"
 pubDate: "2026-12-26"
-heroImage: "/images/avaliacao-sem-filtros-os-microfones-para-iniciantes-comparativos-que-realmente-f.jpg"
+heroImage: "https://images.pexels.com/photos/14540993/pexels-photo-14540993.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "avaliacao"
   - "filtros"

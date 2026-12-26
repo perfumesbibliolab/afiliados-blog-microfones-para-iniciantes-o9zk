@@ -2,7 +2,7 @@
 title: "Radiografia completa dos Microfones para Iniciantes comparativos para quem está começando agora"
 description: "Radiografia completa dos Microfones para Iniciantes comparativos para quem está começando agora"
 pubDate: "2026-12-26"
-heroImage: "/images/radiografia-completa-dos-microfones-para-iniciantes-comparativos-para-quem-esta-.jpg"
+heroImage: "https://images.pexels.com/photos/39934694/pexels-photo-39934694.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfones"
   - "iniciantes"

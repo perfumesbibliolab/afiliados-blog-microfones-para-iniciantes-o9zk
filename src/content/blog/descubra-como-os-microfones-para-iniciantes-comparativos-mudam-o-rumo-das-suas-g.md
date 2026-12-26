@@ -2,7 +2,7 @@
 title: "Descubra como os Microfones para Iniciantes comparativos mudam o rumo das suas gravações em casa"
 description: "Descubra como os Microfones para Iniciantes comparativos mudam o rumo das suas gravações em casa"
 pubDate: "2026-12-26"
-heroImage: "/images/descubra-como-os-microfones-para-iniciantes-comparativos-mudam-o-rumo-das-suas-g.jpg"
+heroImage: "https://images.pexels.com/photos/33108728/pexels-photo-33108728.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "descubra"
   - "como"

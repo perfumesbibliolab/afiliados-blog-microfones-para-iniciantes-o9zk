@@ -2,7 +2,7 @@
 title: "Tudo o que ninguém te contou sobre os Microfones para Iniciantes comparativos atuais"
 description: "Tudo o que ninguém te contou sobre os Microfones para Iniciantes comparativos atuais"
 pubDate: "2026-12-26"
-heroImage: "/images/tudo-o-que-ninguem-te-contou-sobre-os-microfones-para-iniciantes-comparativos-at.jpg"
+heroImage: "https://images.pexels.com/photos/164829/pexels-photo-164829.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones"
   - "Iniciantes"

@@ -2,7 +2,7 @@
 title: "Como interpretar testes de Microfones para Iniciantes comparativos antes de passar o cartão"
 description: "Como interpretar testes de Microfones para Iniciantes comparativos antes de passar o cartão"
 pubDate: "2026-12-26"
-heroImage: "/images/como-interpretar-testes-de-microfones-para-iniciantes-comparativos-antes-de-pass.jpg"
+heroImage: "https://images.pexels.com/photos/164829/pexels-photo-164829.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones"
   - "gravação áudio"

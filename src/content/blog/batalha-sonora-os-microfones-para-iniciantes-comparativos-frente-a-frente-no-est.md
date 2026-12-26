@@ -2,7 +2,7 @@
 title: "Batalha sonora: os Microfones para Iniciantes comparativos frente a frente no estúdio"
 description: "Batalha sonora: os Microfones para Iniciantes comparativos frente a frente no estúdio"
 pubDate: "2026-12-26"
-heroImage: "/images/batalha-sonora-os-microfones-para-iniciantes-comparativos-frente-a-frente-no-est.jpg"
+heroImage: "https://images.pexels.com/photos/41555663/pexels-photo-41555663.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfone inicial"
   - "gravação áudio"
