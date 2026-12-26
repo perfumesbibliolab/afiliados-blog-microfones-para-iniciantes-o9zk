@@ -2,7 +2,7 @@
 title: "Mitigando falhas: o manual definitivo sobre Microfones para Iniciantes problemas e soluções"
 description: "Mitigando falhas: o manual definitivo sobre Microfones para Iniciantes problemas e soluções"
 pubDate: "2026-12-26"
-heroImage: "/images/mitigando-falhas-o-manual-definitivo-sobre-microfones-para-iniciantes-problemas-.jpg"
+heroImage: "https://images.pexels.com/photos/207474/pexels-photo-207474.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfone"
   - "gravador"

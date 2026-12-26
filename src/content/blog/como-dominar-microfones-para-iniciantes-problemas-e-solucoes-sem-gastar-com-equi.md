@@ -2,7 +2,7 @@
 title: "Como dominar Microfones para Iniciantes problemas e soluções sem gastar com equipamentos caros"
 description: "Como dominar Microfones para Iniciantes problemas e soluções sem gastar com equipamentos caros"
 pubDate: "2026-12-26"
-heroImage: "/images/como-dominar-microfones-para-iniciantes-problemas-e-solucoes-sem-gastar-com-equi.jpg"
+heroImage: "https://images.pexels.com/photos/164829/pexels-photo-164829.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfone iniciante"
   - "gravação audio"

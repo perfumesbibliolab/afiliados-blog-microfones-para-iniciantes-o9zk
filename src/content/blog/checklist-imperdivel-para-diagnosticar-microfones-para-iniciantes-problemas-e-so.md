@@ -2,7 +2,7 @@
 title: "Checklist imperdível para diagnosticar Microfones para Iniciantes problemas e soluções"
 description: "Checklist imperdível para diagnosticar Microfones para Iniciantes problemas e soluções"
 pubDate: "2026-12-26"
-heroImage: "/images/checklist-imperdivel-para-diagnosticar-microfones-para-iniciantes-problemas-e-so.jpg"
+heroImage: "https://images.pexels.com/photos/7709212/pexels-photo-7709212.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfone condensador"
   - "microfone dinâmico"

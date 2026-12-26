@@ -2,7 +2,7 @@
 title: "Será que o seu setup sofre com Microfones para Iniciantes problemas e soluções ocultas?"
 description: "Será que o seu setup sofre com Microfones para Iniciantes problemas e soluções ocultas?"
 pubDate: "2026-12-26"
-heroImage: "/images/sera-que-o-seu-setup-sofre-com-microfones-para-iniciantes-problemas-e-solucoes-o.jpg"
+heroImage: "https://images.pexels.com/photos/15846543/pexels-photo-15846543.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones para iniciantes"
   - "problemas comuns de áudio"

@@ -2,7 +2,7 @@
 title: "Tudo o que você precisa saber sobre Microfones para Iniciantes problemas e soluções de conexão"
 description: "Tudo o que você precisa saber sobre Microfones para Iniciantes problemas e soluções de conexão"
 pubDate: "2026-12-26"
-heroImage: "/images/tudo-o-que-voce-precisa-saber-sobre-microfones-para-iniciantes-problemas-e-soluc.jpg"
+heroImage: "https://images.pexels.com/photos/6671687/pexels-photo-6671687.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfone"
   - "gravação audio"

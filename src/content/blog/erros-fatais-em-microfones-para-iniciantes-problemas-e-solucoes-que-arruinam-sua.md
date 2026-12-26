@@ -2,7 +2,7 @@
 title: "Erros fatais em Microfones para Iniciantes problemas e soluções que arruínam sua gravação"
 description: "Erros fatais em Microfones para Iniciantes problemas e soluções que arruínam sua gravação"
 pubDate: "2026-12-26"
-heroImage: "/images/erros-fatais-em-microfones-para-iniciantes-problemas-e-solucoes-que-arruinam-sua.jpg"
+heroImage: "https://images.pexels.com/photos/10668303/pexels-photo-10668303.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones"
   - "gravação de áudio"

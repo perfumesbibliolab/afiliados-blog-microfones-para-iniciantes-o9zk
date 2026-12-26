@@ -2,7 +2,7 @@
 title: "Desvendando mitos sobre Microfones para Iniciantes problemas e soluções que todo novato acredita"
 description: "Desvendando mitos sobre Microfones para Iniciantes problemas e soluções que todo novato acredita"
 pubDate: "2026-12-26"
-heroImage: "/images/desvendando-mitos-sobre-microfones-para-iniciantes-problemas-e-solucoes-que-todo.jpg"
+heroImage: "https://images.pexels.com/photos/33108728/pexels-photo-33108728.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Microfones iniciantes"
   - "escolha microfone"

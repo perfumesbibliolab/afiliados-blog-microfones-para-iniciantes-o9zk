@@ -2,7 +2,7 @@
 title: "Testamos na prática: Microfones para Iniciantes problemas e soluções em ambientes acústicos ruins"
 description: "Testamos na prática: Microfones para Iniciantes problemas e soluções em ambientes acústicos ruins"
 pubDate: "2026-12-26"
-heroImage: "/images/testamos-na-pratica-microfones-para-iniciantes-problemas-e-solucoes-em-ambientes.jpg"
+heroImage: "https://images.pexels.com/photos/3914581/pexels-photo-3914581.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfone"
   - "áudio profissional"

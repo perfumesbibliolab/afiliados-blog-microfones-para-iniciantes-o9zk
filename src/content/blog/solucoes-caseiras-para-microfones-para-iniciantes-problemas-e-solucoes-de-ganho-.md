@@ -2,7 +2,7 @@
 title: "Soluções caseiras para Microfones para Iniciantes problemas e soluções de ganho e volume"
 description: "Soluções caseiras para Microfones para Iniciantes problemas e soluções de ganho e volume"
 pubDate: "2026-12-26"
-heroImage: "/images/solucoes-caseiras-para-microfones-para-iniciantes-problemas-e-solucoes-de-ganho-.jpg"
+heroImage: "https://images.pexels.com/photos/226635/pexels-photo-226635.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ajuste de áudio"
   - "ganho do microfone"

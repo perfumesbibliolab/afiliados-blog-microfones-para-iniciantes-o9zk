@@ -2,7 +2,7 @@
 title: "Guia de sobrevivência: enfrentando Microfones para Iniciantes problemas e soluções no home studio"
 description: "Guia de sobrevivência: enfrentando Microfones para Iniciantes problemas e soluções no home studio"
 pubDate: "2026-12-26"
-heroImage: "/images/guia-de-sobrevivencia-enfrentando-microfones-para-iniciantes-problemas-e-solucoe.jpg"
+heroImage: "https://images.pexels.com/photos/2918998/pexels-photo-2918998.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "microfone home studio"
   - "gravação profissional"

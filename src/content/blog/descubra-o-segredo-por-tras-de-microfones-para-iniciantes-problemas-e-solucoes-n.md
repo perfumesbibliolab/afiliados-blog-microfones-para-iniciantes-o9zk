@@ -2,7 +2,7 @@
 title: "Descubra o segredo por trás de Microfones para Iniciantes problemas e soluções na dublagem"
 description: "Descubra o segredo por trás de Microfones para Iniciantes problemas e soluções na dublagem"
 pubDate: "2026-12-26"
-heroImage: "/images/descubra-o-segredo-por-tras-de-microfones-para-iniciantes-problemas-e-solucoes-n.jpg"
+heroImage: "https://images.pexels.com/photos/41555654/pexels-photo-41555654.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "descubra"
   - "segredo"
